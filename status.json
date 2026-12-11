@@ -1,0 +1,123 @@
+{
+  "last_updated": "2026-12-11T21:26:18.478992+08:00",
+  "last_run": {
+    "available": true,
+    "started_utc": "2026-12-11T13:22:30.957209+00:00",
+    "completed": null,
+    "completed_unknowable": "本檔由 pipeline 的最後一個 stage 寫出,而 pipeline_complete 在它之後才寫 —— 所以「這一跑完成了嗎」在這裡結構上答不出來。要看 pipeline 有沒有正常跑完,讀 prev_run。",
+    "prev_run": {
+      "available": true,
+      "started_utc": "2026-12-10T13:23:24.937212+00:00",
+      "completed": true,
+      "aborted": false,
+      "n_stage_success": 16,
+      "n_stage_failure": 0,
+      "failed_stages": []
+    },
+    "n_stage_success": 15,
+    "n_stage_failure": 0,
+    "failed_stages": [],
+    "slowest": [
+      {
+        "stage": "全市場分析",
+        "sec": 131.5
+      },
+      {
+        "stage": "今日發現掃描",
+        "sec": 42.8
+      },
+      {
+        "stage": "每日稽核",
+        "sec": 20.5
+      }
+    ],
+    "total_sec": 227.5
+  },
+  "next_run": {
+    "available": true,
+    "nominal_utc": "2026-12-14T13:15:00+00:00",
+    "nominal_taipei": "2026-12-14 21:15",
+    "cron": "15 13 * * 1-5",
+    "skipped_holidays": [],
+    "median_late_min": 149,
+    "p90_late_min": 392,
+    "caveat": "名目時間是 cron 排的，**GHA 實測中位遲到 149 分、p90 392 分**（M426）。外部觸發已於 M426 否決，M428 改用多排一個時段當保險。"
+  },
+  "ledgers": [
+    {
+      "file": "state_auction.json",
+      "label": "§21 收盤競價",
+      "note": "★ Phase 2 的分子從這一本數（M449）",
+      "available": true,
+      "open": 16,
+      "closed": 206,
+      "pending": 0,
+      "last_run_date": "2026-12-10"
+    },
+    {
+      "file": "state.json",
+      "label": "champion（舊機制）",
+      "note": "Fib 0.705 折價限價 —— §13.4 已否決，**不計入 Phase 2**",
+      "available": true,
+      "open": 0,
+      "closed": 114,
+      "pending": 0,
+      "last_run_date": "2026-12-11"
+    },
+    {
+      "file": "state_challenger.json",
+      "label": "challenger",
+      "note": "MG1（收盤競價，09-25 起）+ TV004（時鐘暫停中）",
+      "available": true,
+      "open": 53,
+      "closed": 243,
+      "pending": 0,
+      "last_run_date": "2026-12-11"
+    },
+    {
+      "file": "state_trident.json",
+      "label": "㉓ Trident",
+      "note": "PRE-REG §16 forward test",
+      "available": true,
+      "open": 9,
+      "closed": 141,
+      "pending": 1,
+      "last_run_date": "2026-12-11"
+    }
+  ],
+  "clocks": [
+    {
+      "label": "Challenger 時鐘（TV004）",
+      "paused_since": "2026-09-14",
+      "unlock_section": "PRE-REG §14.3"
+    }
+  ],
+  "audit_flags": [],
+  "audits_as_of": "2026-12-11 21:25",
+  "gate": {
+    "life_state": "awaiting",
+    "n_mature_closed": 186,
+    "target_closed": 60,
+    "since": "2026-09-23",
+    "ledger": "state_auction.json (PRE-REG §21 收盤競價)",
+    "ledger_lag_days": 1
+  },
+  "health": {
+    "as_of": "2026-12-11T13:24:22.237940+00:00",
+    "summary": {
+      "universe_size": 547,
+      "succeeded": 547,
+      "failed": 0,
+      "success_rate": 1.0,
+      "data_quality_flag_count": 1
+    },
+    "n_fetch_failures": 0,
+    "n_quality_flags": 1
+  },
+  "missing": [],
+  "nontrading_weekdays_ahead": [
+    "2026-12-25",
+    "2027-01-01"
+  ],
+  "note": "這一頁**只讀不算** —— 每個數字都指向它的來源檔，不在這裡重新判斷任何事（重判會出現同一件事兩個答案）。"
+}
