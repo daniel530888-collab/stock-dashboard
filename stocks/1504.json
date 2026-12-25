@@ -1,0 +1,1397 @@
+{
+  "last_updated": "2026-12-25T13:26:56.901566+00:00",
+  "metadata": {
+    "data_version": "1.5",
+    "update_time": "2026-12-25T13:26:56.901566+00:00",
+    "source": "yfinance+twse_openapi",
+    "total_tracked": 1,
+    "total_succeeded": 1,
+    "missing_data": 0,
+    "status": "ok"
+  },
+  "hold_days": 15,
+  "stock": {
+    "ticker": "1504.TW",
+    "name": "東元",
+    "close_price": 59.8,
+    "price_anomaly": false,
+    "price_anomaly_reason": null,
+    "data_asof": "2026-12-24",
+    "change": 0.5,
+    "change_pct": 0.84,
+    "verified_entry_price": 58.31,
+    "entry_strategy_used": "insufficient_history",
+    "stop_loss": 53.65,
+    "stop_loss_pct": 8.0,
+    "take_profit_1x": 62.97,
+    "take_profit_1_5x": 65.31,
+    "health": {
+      "status": "healthy",
+      "label": "健康",
+      "revenue_growth_pct": 28.1,
+      "margin_change_pp": null,
+      "method": "yoy_monthly_revenue"
+    },
+    "relative_strength_twii": {
+      "stock_return_pct": 3.28,
+      "index_return_pct": -3.23,
+      "relative_strength_pct": 6.51,
+      "alpha_beta": {
+        "beta": 1.0,
+        "alpha_annualized_pct": 17.29,
+        "r_squared": 0.646,
+        "n_obs": 119,
+        "reason": null
+      }
+    },
+    "relative_strength_sox": {
+      "stock_return_pct": 3.28,
+      "index_return_pct": 6.06,
+      "relative_strength_pct": -2.78,
+      "alpha_beta": {
+        "beta": 0.18,
+        "alpha_annualized_pct": -29.18,
+        "r_squared": 0.053,
+        "n_obs": 115,
+        "reason": null
+      }
+    },
+    "rsi": 50.3,
+    "vol_ratio": 0.74,
+    "ma20": 58.38,
+    "atr14": 2.3643,
+    "breakout_signal": false,
+    "pullback_signal": true,
+    "tv004_signal": false,
+    "strategy_explanations": [
+      {
+        "strategy": "pullback",
+        "explain": "股價拉回至20日均線附近(容忍度2%)且未跌破,同時成交量較均量萎縮,顯示賣壓減弱、有機會止穩回升"
+      }
+    ],
+    "score": {
+      "total_score": 53.2,
+      "factors": [
+        {
+          "name": "基本面健康度",
+          "score": 100.0,
+          "weight": 0.25,
+          "contribution": 25.0,
+          "reason": "營收/毛利呈成長趨勢(營收年增28.1%)"
+        },
+        {
+          "name": "相對強弱",
+          "score": 60.8,
+          "weight": 0.2,
+          "contribution": 12.2,
+          "reason": "近期表現強於大盤6.5個百分點"
+        },
+        {
+          "name": "策略訊號品質",
+          "score": 2.8,
+          "weight": 0.35,
+          "contribution": 1.0,
+          "reason": "觸發拉回型訊號,歷史勝率21.2%,Sharpe Ratio -1.843"
+        },
+        {
+          "name": "動能與量能",
+          "score": 75.0,
+          "weight": 0.2,
+          "contribution": 15.0,
+          "reason": "RSI=50.3落在健康動能區間;量能為均量0.74倍,略顯保守"
+        }
+      ],
+      "recommendation_reasons": [
+        "股價拉回至20日均線附近(容忍度2%)且未跌破,同時成交量較均量萎縮,顯示賣壓減弱、有機會止穩回升",
+        "營收/毛利呈成長趨勢(營收年增28.1%)"
+      ],
+      "risk_warnings": [
+        "歷史回測曾出現72.59%的最大回撤,務必做好停損與資金控管"
+      ]
+    },
+    "watch": {
+      "breakout_trigger_price": 62.3,
+      "distance_to_breakout_pct": 4.18,
+      "pullback_zone_low": 57.21,
+      "pullback_zone_high": 59.55
+    },
+    "near_miss": {
+      "breakout_pct": 4.18,
+      "pullback_pct": null
+    },
+    "history": [
+      {
+        "date": "2026-09-30",
+        "open": 69.4,
+        "high": 69.5,
+        "low": 69.0,
+        "close": 69.1
+      },
+      {
+        "date": "2026-10-01",
+        "open": 69.3,
+        "high": 69.4,
+        "low": 68.8,
+        "close": 69.1
+      },
+      {
+        "date": "2026-10-02",
+        "open": 69.2,
+        "high": 70.0,
+        "low": 68.7,
+        "close": 69.7
+      },
+      {
+        "date": "2026-10-05",
+        "open": 70.4,
+        "high": 70.4,
+        "low": 69.0,
+        "close": 69.0
+      },
+      {
+        "date": "2026-10-06",
+        "open": 69.6,
+        "high": 71.4,
+        "low": 69.1,
+        "close": 71.1
+      },
+      {
+        "date": "2026-10-07",
+        "open": 71.9,
+        "high": 73.9,
+        "low": 70.8,
+        "close": 73.3
+      },
+      {
+        "date": "2026-10-08",
+        "open": 72.5,
+        "high": 73.3,
+        "low": 71.0,
+        "close": 71.7
+      },
+      {
+        "date": "2026-10-12",
+        "open": 71.2,
+        "high": 72.6,
+        "low": 71.1,
+        "close": 71.7
+      },
+      {
+        "date": "2026-10-13",
+        "open": 70.6,
+        "high": 71.1,
+        "low": 69.7,
+        "close": 69.7
+      },
+      {
+        "date": "2026-10-14",
+        "open": 70.0,
+        "high": 71.4,
+        "low": 69.8,
+        "close": 70.9
+      },
+      {
+        "date": "2026-10-15",
+        "open": 70.2,
+        "high": 70.5,
+        "low": 68.9,
+        "close": 69.2
+      },
+      {
+        "date": "2026-10-16",
+        "open": 69.6,
+        "high": 71.0,
+        "low": 69.6,
+        "close": 69.7
+      },
+      {
+        "date": "2026-10-19",
+        "open": 70.0,
+        "high": 70.0,
+        "low": 68.3,
+        "close": 69.3
+      },
+      {
+        "date": "2026-10-20",
+        "open": 68.5,
+        "high": 69.3,
+        "low": 68.3,
+        "close": 68.3
+      },
+      {
+        "date": "2026-10-21",
+        "open": 69.1,
+        "high": 70.7,
+        "low": 68.9,
+        "close": 70.6
+      },
+      {
+        "date": "2026-10-22",
+        "open": 70.7,
+        "high": 71.6,
+        "low": 69.7,
+        "close": 69.7
+      },
+      {
+        "date": "2026-10-23",
+        "open": 69.7,
+        "high": 69.7,
+        "low": 69.7,
+        "close": 69.7
+      },
+      {
+        "date": "2026-10-27",
+        "open": 71.0,
+        "high": 71.2,
+        "low": 68.6,
+        "close": 69.0
+      },
+      {
+        "date": "2026-10-28",
+        "open": 70.0,
+        "high": 70.6,
+        "low": 69.2,
+        "close": 70.2
+      },
+      {
+        "date": "2026-10-29",
+        "open": 70.1,
+        "high": 70.4,
+        "low": 69.2,
+        "close": 69.5
+      },
+      {
+        "date": "2026-10-30",
+        "open": 69.0,
+        "high": 69.3,
+        "low": 66.7,
+        "close": 69.1
+      },
+      {
+        "date": "2026-11-02",
+        "open": 69.9,
+        "high": 71.0,
+        "low": 68.5,
+        "close": 69.3
+      },
+      {
+        "date": "2026-11-03",
+        "open": 68.1,
+        "high": 68.9,
+        "low": 66.2,
+        "close": 66.2
+      },
+      {
+        "date": "2026-11-04",
+        "open": 66.8,
+        "high": 67.2,
+        "low": 63.1,
+        "close": 65.0
+      },
+      {
+        "date": "2026-11-05",
+        "open": 65.0,
+        "high": 66.5,
+        "low": 63.2,
+        "close": 63.4
+      },
+      {
+        "date": "2026-11-06",
+        "open": 57.5,
+        "high": 60.5,
+        "low": 57.2,
+        "close": 59.7
+      },
+      {
+        "date": "2026-11-09",
+        "open": 61.0,
+        "high": 65.6,
+        "low": 60.7,
+        "close": 65.6
+      },
+      {
+        "date": "2026-11-10",
+        "open": 65.6,
+        "high": 66.4,
+        "low": 63.2,
+        "close": 63.8
+      },
+      {
+        "date": "2026-11-11",
+        "open": 63.8,
+        "high": 65.6,
+        "low": 63.0,
+        "close": 65.2
+      },
+      {
+        "date": "2026-11-12",
+        "open": 65.0,
+        "high": 65.9,
+        "low": 63.1,
+        "close": 63.1
+      },
+      {
+        "date": "2026-11-13",
+        "open": 63.7,
+        "high": 65.2,
+        "low": 63.5,
+        "close": 64.8
+      },
+      {
+        "date": "2026-11-16",
+        "open": 65.2,
+        "high": 65.3,
+        "low": 60.3,
+        "close": 60.5
+      },
+      {
+        "date": "2026-11-17",
+        "open": 61.0,
+        "high": 62.0,
+        "low": 58.9,
+        "close": 60.1
+      },
+      {
+        "date": "2026-11-18",
+        "open": 61.2,
+        "high": 61.4,
+        "low": 58.0,
+        "close": 59.5
+      },
+      {
+        "date": "2026-11-19",
+        "open": 59.9,
+        "high": 61.1,
+        "low": 56.6,
+        "close": 56.8
+      },
+      {
+        "date": "2026-11-20",
+        "open": 55.8,
+        "high": 55.8,
+        "low": 51.5,
+        "close": 51.9
+      },
+      {
+        "date": "2026-11-23",
+        "open": 51.5,
+        "high": 54.3,
+        "low": 50.9,
+        "close": 53.5
+      },
+      {
+        "date": "2026-11-24",
+        "open": 58.6,
+        "high": 58.8,
+        "low": 57.3,
+        "close": 58.7
+      },
+      {
+        "date": "2026-11-25",
+        "open": 56.1,
+        "high": 56.2,
+        "low": 52.9,
+        "close": 54.4
+      },
+      {
+        "date": "2026-11-26",
+        "open": 55.8,
+        "high": 57.7,
+        "low": 55.3,
+        "close": 57.4
+      },
+      {
+        "date": "2026-11-27",
+        "open": 57.0,
+        "high": 58.2,
+        "low": 57.0,
+        "close": 57.9
+      },
+      {
+        "date": "2026-11-30",
+        "open": 58.5,
+        "high": 61.5,
+        "low": 58.5,
+        "close": 59.9
+      },
+      {
+        "date": "2026-12-01",
+        "open": 60.3,
+        "high": 62.3,
+        "low": 60.3,
+        "close": 62.0
+      },
+      {
+        "date": "2026-12-02",
+        "open": 62.2,
+        "high": 62.3,
+        "low": 59.3,
+        "close": 59.6
+      },
+      {
+        "date": "2026-12-03",
+        "open": 59.5,
+        "high": 62.0,
+        "low": 59.3,
+        "close": 61.7
+      },
+      {
+        "date": "2026-12-04",
+        "open": 61.5,
+        "high": 61.8,
+        "low": 59.7,
+        "close": 59.7
+      },
+      {
+        "date": "2026-12-07",
+        "open": 58.5,
+        "high": 58.5,
+        "low": 56.1,
+        "close": 57.0
+      },
+      {
+        "date": "2026-12-08",
+        "open": 57.0,
+        "high": 59.5,
+        "low": 56.5,
+        "close": 58.6
+      },
+      {
+        "date": "2026-12-09",
+        "open": 58.0,
+        "high": 58.9,
+        "low": 57.3,
+        "close": 58.0
+      },
+      {
+        "date": "2026-12-10",
+        "open": 59.0,
+        "high": 59.8,
+        "low": 58.8,
+        "close": 58.9
+      },
+      {
+        "date": "2026-12-11",
+        "open": 56.7,
+        "high": 57.8,
+        "low": 55.9,
+        "close": 56.1
+      },
+      {
+        "date": "2026-12-14",
+        "open": 56.5,
+        "high": 57.3,
+        "low": 54.8,
+        "close": 55.0
+      },
+      {
+        "date": "2026-12-15",
+        "open": 54.9,
+        "high": 55.4,
+        "low": 53.3,
+        "close": 53.5
+      },
+      {
+        "date": "2026-12-16",
+        "open": 52.6,
+        "high": 55.5,
+        "low": 51.3,
+        "close": 55.2
+      },
+      {
+        "date": "2026-12-17",
+        "open": 56.2,
+        "high": 57.5,
+        "low": 56.2,
+        "close": 57.4
+      },
+      {
+        "date": "2026-12-18",
+        "open": 59.0,
+        "high": 59.2,
+        "low": 57.6,
+        "close": 57.7
+      },
+      {
+        "date": "2026-12-21",
+        "open": 59.0,
+        "high": 60.0,
+        "low": 58.2,
+        "close": 60.0
+      },
+      {
+        "date": "2026-12-22",
+        "open": 60.0,
+        "high": 61.2,
+        "low": 59.4,
+        "close": 60.3
+      },
+      {
+        "date": "2026-12-23",
+        "open": 60.3,
+        "high": 60.7,
+        "low": 58.9,
+        "close": 59.3
+      },
+      {
+        "date": "2026-12-24",
+        "open": 60.0,
+        "high": 60.4,
+        "low": 59.1,
+        "close": 59.8
+      }
+    ],
+    "backtest": {
+      "breakout": {
+        "signal_count": 2,
+        "win_rate": 0.0,
+        "avg_return": -12.72,
+        "avg_win_relative_position": null,
+        "sharpe_ratio": -5.273,
+        "sortino_ratio": -3.592,
+        "calmar_ratio": -15.771,
+        "cagr_pct": -90.37,
+        "max_drawdown_pct": 5.73,
+        "recovery_factor": -4.24,
+        "profit_factor": 0.0,
+        "expectancy_pct": -12.72
+      },
+      "pullback": {
+        "signal_count": 33,
+        "win_rate": 21.2,
+        "avg_return": -3.2,
+        "avg_win_relative_position": 0.397,
+        "sharpe_ratio": -1.843,
+        "sortino_ratio": -1.714,
+        "calmar_ratio": -0.614,
+        "cagr_pct": -44.55,
+        "max_drawdown_pct": 72.59,
+        "recovery_factor": -0.94,
+        "profit_factor": 0.32,
+        "expectancy_pct": -3.2
+      }
+    },
+    "walk_forward": {
+      "breakout": {
+        "n_folds": 3,
+        "folds": [
+          {
+            "fold": 1,
+            "start_date": "2026-03-24",
+            "end_date": "2026-06-24",
+            "signal_count": 0,
+            "win_rate": null,
+            "avg_return": null,
+            "sharpe_ratio": null,
+            "sortino_ratio": null,
+            "calmar_ratio": null,
+            "cagr_pct": null,
+            "max_drawdown_pct": null,
+            "recovery_factor": null,
+            "profit_factor": null,
+            "expectancy_pct": null
+          },
+          {
+            "fold": 2,
+            "start_date": "2026-06-25",
+            "end_date": "2026-09-22",
+            "signal_count": 0,
+            "win_rate": null,
+            "avg_return": null,
+            "sharpe_ratio": null,
+            "sortino_ratio": null,
+            "calmar_ratio": null,
+            "cagr_pct": null,
+            "max_drawdown_pct": null,
+            "recovery_factor": null,
+            "profit_factor": null,
+            "expectancy_pct": null
+          },
+          {
+            "fold": 3,
+            "start_date": "2026-09-23",
+            "end_date": "2026-12-24",
+            "signal_count": 1,
+            "win_rate": 0.0,
+            "avg_return": -5.73,
+            "sharpe_ratio": null,
+            "sortino_ratio": null,
+            "calmar_ratio": null,
+            "cagr_pct": -62.89,
+            "max_drawdown_pct": 0.0,
+            "recovery_factor": null,
+            "profit_factor": 0.0,
+            "expectancy_pct": -5.73
+          }
+        ],
+        "consistency": {
+          "folds_with_signal": 1,
+          "profitable_folds": 0,
+          "profitable_fold_ratio": 0.0,
+          "is_consistent": false,
+          "reason": null
+        }
+      },
+      "pullback": {
+        "n_folds": 3,
+        "folds": [
+          {
+            "fold": 1,
+            "start_date": "2026-03-24",
+            "end_date": "2026-06-24",
+            "signal_count": 7,
+            "win_rate": 100.0,
+            "avg_return": 9.14,
+            "sharpe_ratio": 7.556,
+            "sortino_ratio": null,
+            "calmar_ratio": null,
+            "cagr_pct": 328.14,
+            "max_drawdown_pct": 0.0,
+            "recovery_factor": null,
+            "profit_factor": null,
+            "expectancy_pct": 9.14
+          },
+          {
+            "fold": 2,
+            "start_date": "2026-06-25",
+            "end_date": "2026-09-22",
+            "signal_count": 10,
+            "win_rate": 60.0,
+            "avg_return": 3.44,
+            "sharpe_ratio": 2.142,
+            "sortino_ratio": 3.304,
+            "calmar_ratio": 15.106,
+            "cagr_pct": 71.0,
+            "max_drawdown_pct": 4.7,
+            "recovery_factor": 8.01,
+            "profit_factor": 3.22,
+            "expectancy_pct": 3.44
+          },
+          {
+            "fold": 3,
+            "start_date": "2026-09-23",
+            "end_date": "2026-12-24",
+            "signal_count": 12,
+            "win_rate": 8.3,
+            "avg_return": -8.16,
+            "sharpe_ratio": -5.518,
+            "sortino_ratio": -3.199,
+            "calmar_ratio": -1.18,
+            "cagr_pct": -76.85,
+            "max_drawdown_pct": 65.14,
+            "recovery_factor": -1.0,
+            "profit_factor": 0.01,
+            "expectancy_pct": -8.16
+          }
+        ],
+        "consistency": {
+          "folds_with_signal": 3,
+          "profitable_folds": 2,
+          "profitable_fold_ratio": 0.67,
+          "is_consistent": true,
+          "reason": null
+        }
+      }
+    },
+    "monte_carlo": {
+      "breakout": {
+        "n_simulations": null,
+        "n_trades": null,
+        "final_return_pct": {
+          "p5": null,
+          "p25": null,
+          "p50": null,
+          "p75": null,
+          "p95": null
+        },
+        "max_drawdown_pct": {
+          "p50": null,
+          "p95": null
+        },
+        "probability_of_loss_pct": null,
+        "reason": "歷史交易樣本不足(僅2筆,需至少10筆),無法做蒙地卡羅模擬"
+      },
+      "pullback": {
+        "n_simulations": 1000,
+        "n_trades": 40,
+        "final_return_pct": {
+          "p5": -75.85,
+          "p25": -59.47,
+          "p50": -43.12,
+          "p75": -15.4,
+          "p95": 28.91
+        },
+        "max_drawdown_pct": {
+          "p50": 55.59,
+          "p95": 78.49
+        },
+        "probability_of_loss_pct": 85.7,
+        "reason": null
+      }
+    },
+    "report_metrics": {
+      "breakout": {
+        "exposure": {
+          "exposure_pct": 15.87,
+          "held_days": 30,
+          "total_days": 189,
+          "reason": null
+        },
+        "capacity": {
+          "daily_capacity_twd": 3286957,
+          "median_daily_turnover_twd": 328695746,
+          "participation_rate_pct": 1.0,
+          "lookback_days": 59,
+          "reason": null
+        },
+        "rolling_return": {
+          "window": 5,
+          "series": [],
+          "best_pct": null,
+          "worst_pct": null,
+          "latest_pct": null,
+          "reason": "交易筆數 2 筆,不足以組成 5 筆的滾動視窗"
+        },
+        "rolling_sharpe": {
+          "window": 5,
+          "series": [],
+          "best": null,
+          "worst": null,
+          "latest": null,
+          "reason": "交易筆數 2 筆,不足以組成 5 筆的滾動視窗"
+        },
+        "drawdown_timeline": {
+          "series": [
+            0.0,
+            5.73
+          ],
+          "max_drawdown_pct": 5.73,
+          "longest_drawdown_trades": 1,
+          "current_drawdown_pct": 5.73,
+          "reason": null
+        }
+      },
+      "pullback": {
+        "exposure": {
+          "exposure_pct": 84.13,
+          "held_days": 159,
+          "total_days": 189,
+          "reason": null
+        },
+        "capacity": {
+          "daily_capacity_twd": 3286957,
+          "median_daily_turnover_twd": 328695746,
+          "participation_rate_pct": 1.0,
+          "lookback_days": 59,
+          "reason": null
+        },
+        "rolling_return": {
+          "window": 5,
+          "series": [
+            69.04,
+            59.11,
+            43.13,
+            24.67,
+            -2.91,
+            -11.49,
+            -20.07,
+            -25.45,
+            -25.85,
+            -16.82,
+            -8.95,
+            1.39,
+            18.76,
+            35.47,
+            47.89,
+            54.18,
+            35.74,
+            19.0,
+            2.64,
+            -8.31,
+            -17.47,
+            -14.88,
+            -13.77,
+            -10.65,
+            -6.49,
+            -5.68,
+            -7.27,
+            -12.4,
+            -16.9,
+            -26.33,
+            -35.8,
+            -37.48,
+            -41.23,
+            -46.58,
+            -51.18,
+            -45.15
+          ],
+          "best_pct": 69.04,
+          "worst_pct": -51.18,
+          "latest_pct": -45.15,
+          "reason": null
+        },
+        "rolling_sharpe": {
+          "window": 5,
+          "series": [
+            12.305,
+            11.661,
+            6.199,
+            3.063,
+            -0.187,
+            -1.258,
+            -3.768,
+            -6.19,
+            -6.452,
+            -8.115,
+            -1.844,
+            0.287,
+            2.531,
+            5.476,
+            15.088,
+            37.682,
+            4.206,
+            2.127,
+            0.415,
+            -1.084,
+            -12.13,
+            -9.116,
+            -8.212,
+            -11.15,
+            -4.352,
+            -3.897,
+            -3.88,
+            -3.263,
+            -4.022,
+            -6.417,
+            -8.763,
+            -11.366,
+            -11.395,
+            -13.08,
+            -11.885,
+            -7.116
+          ],
+          "best": 37.682,
+          "worst": -13.08,
+          "latest": -7.116,
+          "reason": null
+        },
+        "drawdown_timeline": {
+          "series": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.04,
+            14.59,
+            18.38,
+            20.65,
+            25.45,
+            28.11,
+            28.96,
+            25.68,
+            19.55,
+            11.47,
+            2.61,
+            0.0,
+            0.0,
+            4.69,
+            8.05,
+            12.76,
+            15.92,
+            17.47,
+            18.87,
+            20.71,
+            22.05,
+            21.37,
+            22.16,
+            24.77,
+            30.54,
+            35.22,
+            42.08,
+            50.03,
+            52.97,
+            59.18,
+            65.4,
+            71.72,
+            72.59
+          ],
+          "max_drawdown_pct": 72.59,
+          "longest_drawdown_trades": 20,
+          "current_drawdown_pct": 72.59,
+          "reason": null
+        }
+      }
+    },
+    "trading_modes": {
+      "short_term": {
+        "mode": "short_term",
+        "label": "短線交易",
+        "hold_days": 15,
+        "risk_per_trade_pct": 1.0,
+        "total_score": 69.5,
+        "confidence": {
+          "score": 61.5,
+          "reason": "五個維度存在部分分歧,建議搭配其他條件確認",
+          "tier": "medium"
+        },
+        "decision": {
+          "action": "NO_TRADE",
+          "reason": "未通過模式篩選條件,不建議交易"
+        },
+        "position_sizing": {
+          "recommended_method": "dynamic",
+          "recommended_capital_fraction": 0.0,
+          "entry_price": 59.8,
+          "stop_loss": 55.02,
+          "risk_per_trade_pct": 1.0,
+          "methods": {
+            "fixed_risk": {
+              "method": "fixed_risk",
+              "label": "固定風險%",
+              "capital_fraction": 0.125105,
+              "risk_fraction": 0.01,
+              "risk_per_share": 4.78,
+              "stop_distance_pct": 7.99,
+              "formula": "資金比例 = 每筆風險% ÷ 停損幅度%   (等價於:可承受虧損 ÷ 每股風險 × 進場價 ÷ 本金)",
+              "steps": [
+                "每股風險 = 進場價 59.80 − 停損價 55.02 = 4.78 元",
+                "停損幅度 = 4.78 ÷ 59.80 = 7.99%",
+                "資金比例 = 每筆風險 1.00% ÷ 停損幅度 7.99% = 0.1251(本金的 12.51%)",
+                "→ 本金 100 萬時,建議投入 125,105 元,最壞情況虧 10,000 元"
+              ],
+              "caveat": "前提是停損真的守得住。跳空跌破停損時實際虧損會超過預算,這是所有固定風險法共同的假設限制。",
+              "reason": null
+            },
+            "atr": {
+              "method": "atr",
+              "label": "ATR 部位",
+              "capital_fraction": 0.126465,
+              "risk_fraction": 0.01,
+              "atr": 2.36,
+              "atr_multiplier": 2.0,
+              "stop_distance_pct": 7.91,
+              "formula": "停損距離 = ATR × 倍數;資金比例 = 每筆風險% ÷ (停損距離 ÷ 進場價)",
+              "steps": [
+                "停損距離 = ATR 2.36 × 2.0 = 4.73 元",
+                "換算幅度 = 4.73 ÷ 59.80 = 7.91%",
+                "資金比例 = 1.00% ÷ 7.91% = 0.1265",
+                "→ 本金 100 萬時,建議投入 126,465 元"
+              ],
+              "caveat": "ATR 是近期平均波動,不含跳空。財報、法說會、突發利空造成的跳空會直接跳過這個停損距離。",
+              "reason": null
+            },
+            "volatility": {
+              "method": "volatility",
+              "label": "波動度部位",
+              "capital_fraction": 0.411593,
+              "risk_fraction": null,
+              "stock_annual_vol_pct": 48.59,
+              "formula": "資金比例 = 目標年化波動% ÷ 個股年化波動%;個股年化波動 = 日報酬標準差 × √252",
+              "steps": [
+                "日報酬標準差 = 3.061%(取樣 120 天)",
+                "個股年化波動 = 3.061% × √252 = 48.59%",
+                "資金比例 = 目標 20.00% ÷ 48.59% = 0.4116",
+                "→ 本金 100 萬時,建議投入 411,593 元"
+              ],
+              "caveat": "用歷史波動預測未來波動。波動會叢聚(平靜期後常接劇烈期),所以在市場由靜轉動的轉折點,這個方法會系統性低估風險。",
+              "reason": null
+            },
+            "kelly": {
+              "method": "kelly",
+              "label": "凱利公式",
+              "capital_fraction": null,
+              "risk_fraction": null,
+              "formula": null,
+              "steps": [],
+              "caveat": null,
+              "reason": "凱利值為負,代表此策略不具正期望值,不應投入資金"
+            },
+            "dynamic": {
+              "method": "dynamic",
+              "label": "動態部位",
+              "capital_fraction": 0.0,
+              "risk_fraction": null,
+              "multiplier": 0.0,
+              "formula": "最終資金比例 = 固定風險%基準 × 大盤環境乘數 × 回撤乘數 × 篩選乘數",
+              "steps": [
+                "基準(固定風險%)資金比例 = 0.1251",
+                "大盤空頭 → ×0.5(空頭中逆勢做多應減碼)",
+                "目前回撤等級 severe → ×0.0(停止新倉)",
+                "未通過該模式的硬性篩選 → ×0(不該進場)",
+                "最終資金比例 = 0.1251 × 0.00 = 0.0000"
+              ],
+              "caveat": "目前環境下建議不進場。這是刻意的:硬性條件沒過或已在深度回撤時,最好的部位大小就是零。",
+              "reason": null
+            }
+          },
+          "note": "資金比例乘上你的本金就是建議投入金額;建議股數 = 投入金額 ÷ 進場價(台股零股可買,不需湊整張)。本金只存在你的瀏覽器,系統不知道也不需要知道。"
+        },
+        "dimensions": {
+          "trend": {
+            "score": 60.0,
+            "weight": 0.2,
+            "reason": "均線糾結、MACD 柱狀體為正"
+          },
+          "momentum": {
+            "score": 95.0,
+            "weight": 0.3,
+            "reason": "RSI 50 位於健康動能區、5日動能 +4.2%、KD 黃金交叉方向"
+          },
+          "volume": {
+            "score": 40.0,
+            "weight": 0.25,
+            "reason": "量能萎縮 0.6 倍"
+          },
+          "fundamental": {
+            "score": 85.0,
+            "weight": 0.1,
+            "reason": "營收成長,基本面健康"
+          },
+          "risk": {
+            "score": 70.0,
+            "weight": 0.15,
+            "reason": "波動中等(ATR 4.0%)、歷史最大回撤 5.73% 可控"
+          }
+        },
+        "passes_filters": false,
+        "filter_reasons": [
+          "量能 0.6 倍低於門檻 1.5",
+          "未達爆量確認條件"
+        ],
+        "levels": {
+          "entry_price": 59.8,
+          "stop_loss": 55.02,
+          "take_profit": 64.58,
+          "take_profit_1_5x": 66.98,
+          "stop_loss_pct": 8.0,
+          "take_profit_pct": 8.0,
+          "risk_reward": 1.0,
+          "reason": null
+        },
+        "reason": null
+      },
+      "swing": {
+        "mode": "swing",
+        "label": "波段交易",
+        "hold_days": 15,
+        "risk_per_trade_pct": 1.5,
+        "total_score": 72.8,
+        "confidence": {
+          "score": 61.5,
+          "reason": "五個維度存在部分分歧,建議搭配其他條件確認",
+          "tier": "medium"
+        },
+        "decision": {
+          "action": "NO_TRADE",
+          "reason": "未通過模式篩選條件,不建議交易"
+        },
+        "position_sizing": {
+          "recommended_method": "dynamic",
+          "recommended_capital_fraction": 0.0,
+          "entry_price": 59.8,
+          "stop_loss": 55.02,
+          "risk_per_trade_pct": 1.5,
+          "methods": {
+            "fixed_risk": {
+              "method": "fixed_risk",
+              "label": "固定風險%",
+              "capital_fraction": 0.187657,
+              "risk_fraction": 0.015,
+              "risk_per_share": 4.78,
+              "stop_distance_pct": 7.99,
+              "formula": "資金比例 = 每筆風險% ÷ 停損幅度%   (等價於:可承受虧損 ÷ 每股風險 × 進場價 ÷ 本金)",
+              "steps": [
+                "每股風險 = 進場價 59.80 − 停損價 55.02 = 4.78 元",
+                "停損幅度 = 4.78 ÷ 59.80 = 7.99%",
+                "資金比例 = 每筆風險 1.50% ÷ 停損幅度 7.99% = 0.1877(本金的 18.77%)",
+                "→ 本金 100 萬時,建議投入 187,657 元,最壞情況虧 15,000 元"
+              ],
+              "caveat": "前提是停損真的守得住。跳空跌破停損時實際虧損會超過預算,這是所有固定風險法共同的假設限制。",
+              "reason": null
+            },
+            "atr": {
+              "method": "atr",
+              "label": "ATR 部位",
+              "capital_fraction": 0.189698,
+              "risk_fraction": 0.015,
+              "atr": 2.36,
+              "atr_multiplier": 2.0,
+              "stop_distance_pct": 7.91,
+              "formula": "停損距離 = ATR × 倍數;資金比例 = 每筆風險% ÷ (停損距離 ÷ 進場價)",
+              "steps": [
+                "停損距離 = ATR 2.36 × 2.0 = 4.73 元",
+                "換算幅度 = 4.73 ÷ 59.80 = 7.91%",
+                "資金比例 = 1.50% ÷ 7.91% = 0.1897",
+                "→ 本金 100 萬時,建議投入 189,698 元"
+              ],
+              "caveat": "ATR 是近期平均波動,不含跳空。財報、法說會、突發利空造成的跳空會直接跳過這個停損距離。",
+              "reason": null
+            },
+            "volatility": {
+              "method": "volatility",
+              "label": "波動度部位",
+              "capital_fraction": 0.411593,
+              "risk_fraction": null,
+              "stock_annual_vol_pct": 48.59,
+              "formula": "資金比例 = 目標年化波動% ÷ 個股年化波動%;個股年化波動 = 日報酬標準差 × √252",
+              "steps": [
+                "日報酬標準差 = 3.061%(取樣 120 天)",
+                "個股年化波動 = 3.061% × √252 = 48.59%",
+                "資金比例 = 目標 20.00% ÷ 48.59% = 0.4116",
+                "→ 本金 100 萬時,建議投入 411,593 元"
+              ],
+              "caveat": "用歷史波動預測未來波動。波動會叢聚(平靜期後常接劇烈期),所以在市場由靜轉動的轉折點,這個方法會系統性低估風險。",
+              "reason": null
+            },
+            "kelly": {
+              "method": "kelly",
+              "label": "凱利公式",
+              "capital_fraction": null,
+              "risk_fraction": null,
+              "formula": null,
+              "steps": [],
+              "caveat": null,
+              "reason": "凱利值為負,代表此策略不具正期望值,不應投入資金"
+            },
+            "dynamic": {
+              "method": "dynamic",
+              "label": "動態部位",
+              "capital_fraction": 0.0,
+              "risk_fraction": null,
+              "multiplier": 0.0,
+              "formula": "最終資金比例 = 固定風險%基準 × 大盤環境乘數 × 回撤乘數 × 篩選乘數",
+              "steps": [
+                "基準(固定風險%)資金比例 = 0.1877",
+                "大盤空頭 → ×0.5(空頭中逆勢做多應減碼)",
+                "目前回撤等級 severe → ×0.0(停止新倉)",
+                "未通過該模式的硬性篩選 → ×0(不該進場)",
+                "最終資金比例 = 0.1877 × 0.00 = 0.0000"
+              ],
+              "caveat": "目前環境下建議不進場。這是刻意的:硬性條件沒過或已在深度回撤時,最好的部位大小就是零。",
+              "reason": null
+            }
+          },
+          "note": "資金比例乘上你的本金就是建議投入金額;建議股數 = 投入金額 ÷ 進場價(台股零股可買,不需湊整張)。本金只存在你的瀏覽器,系統不知道也不需要知道。"
+        },
+        "dimensions": {
+          "trend": {
+            "score": 60.0,
+            "weight": 0.3,
+            "reason": "均線糾結、MACD 柱狀體為正"
+          },
+          "momentum": {
+            "score": 95.0,
+            "weight": 0.2,
+            "reason": "RSI 50 位於健康動能區、5日動能 +4.2%、KD 黃金交叉方向"
+          },
+          "volume": {
+            "score": 40.0,
+            "weight": 0.1,
+            "reason": "量能萎縮 0.6 倍"
+          },
+          "fundamental": {
+            "score": 85.0,
+            "weight": 0.25,
+            "reason": "營收成長,基本面健康"
+          },
+          "risk": {
+            "score": 70.0,
+            "weight": 0.15,
+            "reason": "波動中等(ATR 4.0%)、歷史最大回撤 5.73% 可控"
+          }
+        },
+        "passes_filters": false,
+        "filter_reasons": [
+          "ADX 20 低於門檻 25(趨勢不明確)",
+          "量能 0.6 倍低於門檻 1.0"
+        ],
+        "levels": {
+          "entry_price": 59.8,
+          "stop_loss": 55.02,
+          "take_profit": 64.58,
+          "take_profit_1_5x": 66.98,
+          "stop_loss_pct": 8.0,
+          "take_profit_pct": 8.0,
+          "risk_reward": 1.0,
+          "reason": null
+        },
+        "reason": null
+      }
+    },
+    "risk_report": {
+      "r_multiple": {
+        "r_values": [
+          1.8,
+          1.5,
+          1.41,
+          1.64,
+          0.6,
+          0.96,
+          0.09,
+          -0.38,
+          -1.49,
+          -0.55,
+          -0.35,
+          -0.76,
+          -0.45,
+          -0.15,
+          0.58,
+          1.03,
+          1.26,
+          1.25,
+          0.99,
+          1.13,
+          -0.59,
+          -0.44,
+          -0.64,
+          -0.45,
+          -0.23,
+          -0.21,
+          -0.28,
+          -0.21,
+          0.11,
+          -0.13,
+          -0.42,
+          -0.96,
+          -0.84,
+          -1.32,
+          -1.72,
+          -0.74,
+          -1.65,
+          -1.91,
+          -2.28,
+          -0.38
+        ],
+        "avg_r": -0.13,
+        "max_r": 1.8,
+        "min_r": -2.28,
+        "total_r": -5.18,
+        "reason": null
+      },
+      "expected_value": {
+        "win_rate_pct": 35.0,
+        "avg_win_pct": 8.19,
+        "avg_loss_pct": 6.01,
+        "expected_value_pct": -1.037,
+        "is_tradeable": false,
+        "reason": "期望值為負或零,長期執行會虧損,不建議交易"
+      },
+      "kelly": {
+        "kelly_pct": -12.66,
+        "adjusted_kelly_pct": -6.33,
+        "fraction": 0.5,
+        "win_loss_ratio": 1.36,
+        "reason": "凱利值為負,代表此策略不具正期望值,不應投入資金"
+      },
+      "var": {
+        "var": {
+          "95": -13.8,
+          "99": -17.09
+        },
+        "cvar": {
+          "95": -16.76,
+          "99": -18.27
+        },
+        "n_trades": 40,
+        "reason": null
+      },
+      "drawdown_status": {
+        "level": "severe",
+        "current_drawdown_pct": 72.59,
+        "action": "回撤已達 72.6%(超過 30%),建議暫停新交易並全面檢視策略是否失效",
+        "reason": null
+      },
+      "based_on_strategy": "pullback",
+      "based_on_max_drawdown_pct": 72.59
+    },
+    "smart_money": {
+      "order_blocks": [
+        {
+          "direction": "bearish",
+          "zone_low": 63.5,
+          "zone_high": 65.2,
+          "formed_date": "2026-11-13",
+          "break_date": "2026-11-20",
+          "tested": false
+        },
+        {
+          "direction": "bearish",
+          "zone_low": 63.5,
+          "zone_high": 65.2,
+          "formed_date": "2026-11-13",
+          "break_date": "2026-11-19",
+          "tested": false
+        },
+        {
+          "direction": "bearish",
+          "zone_low": 66.7,
+          "zone_high": 69.3,
+          "formed_date": "2026-10-30",
+          "break_date": "2026-11-04",
+          "tested": false
+        }
+      ],
+      "fair_value_gaps": [
+        {
+          "direction": "bullish",
+          "zone_low": 57.5,
+          "zone_high": 58.2,
+          "formed_date": "2026-12-18"
+        },
+        {
+          "direction": "bullish",
+          "zone_low": 55.5,
+          "zone_high": 57.6,
+          "formed_date": "2026-12-17"
+        },
+        {
+          "direction": "bullish",
+          "zone_low": 55.4,
+          "zone_high": 56.2,
+          "formed_date": "2026-12-16"
+        }
+      ],
+      "power_of_three": {
+        "phase": "unclear",
+        "confidence": "low",
+        "range_low": 50.9,
+        "range_high": 62.3,
+        "reason": "目前型態不明確,不硬套 AMD 階段"
+      },
+      "errors": [],
+      "price_in_zones": []
+    },
+    "valuation": {
+      "pe_ratio": 21.13,
+      "pb_ratio": 1.45,
+      "dividend_yield_pct": 3.34,
+      "as_of": "2026-12-24",
+      "reason": null
+    },
+    "data_quality": {
+      "ticker": "1504.TW",
+      "is_valid": true,
+      "issues": [],
+      "row_count": 189
+    },
+    "corporate_events": {
+      "upcoming_exdividend": null,
+      "recent_disclosures": [
+        {
+          "date": "2026-12-24",
+          "subject": "代子公司東安投資(股)公司公告董事會決議認購基金案"
+        },
+        {
+          "date": "2026-12-24",
+          "subject": "代子公司東安投資(股)公司公告董事會決議處份基金案"
+        }
+      ]
+    },
+    "trident_signal": null,
+    "mg1_signal": false,
+    "mg1_chg_signed": -0.01264
+  }
+}

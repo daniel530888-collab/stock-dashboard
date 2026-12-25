@@ -1,0 +1,212 @@
+{
+  "last_updated": "2026-12-25",
+  "headline_pct": 100.0,
+  "life_state": "closed",
+  "life_states": [
+    "closed",
+    "stirring",
+    "awaiting",
+    "open"
+  ],
+  "gate": "Phase 2",
+  "scope": "breakout",
+  "since": "2026-09-23",
+  "n_mature_closed": 195,
+  "n_immature_closed": 28,
+  "n_open": 44,
+  "n_pending": 0,
+  "ledger": "state_auction.json (PRE-REG §21 收盤競價)",
+  "ledger_last_run": "2026-12-24",
+  "ledger_lag_days": 1,
+  "target_closed": 60,
+  "paused_since": null,
+  "paused_reason": null,
+  "unpause_condition": null,
+  "time_pct": null,
+  "est_days": null,
+  "time_caveat": "時間進度只是參考。**時間到了不等於樣本到了** —— 觸發率會隨 regime 變,而判準看的是樣本數不是天數(PRE-REG 12.4 第 1 條)。",
+  "basis": "PRE-REGISTRATION 12.4 第 1 條:60 筆成熟世代的已平倉 breakout",
+  "why_this_number": "路線圖鐵律第一條「Phase 2 過不了就不要往下走」—— 其他 Gate 全過也不會讓系統變成可用的,所以總進度就是 Phase 2 的進度,不是各 Gate 加權平均(權重沒有客觀依據,捏一個出來只會做出看起來精確的假數字)。",
+  "mature_caveat": "只計成熟世代(進場日 + max_hold_days <= 今天)。未成熟的世代還有部位開著,算進來就是「輸家已結算、贏家還開著」,M237 量到偏差 −2.77pp。",
+  "challengers": {
+    "tv004_smc_choch": {
+      "label": "空頭轉多·結構突破",
+      "n_closed": 0,
+      "open": 0
+    },
+    "mg1_margin_shift": {
+      "label": "融資異動·幅度",
+      "n_closed": 66,
+      "open": 74
+    }
+  },
+  "gates": {
+    "A": {
+      "since": "2026-11-17",
+      "target": 10,
+      "n": 28,
+      "streak_since": "2026-11-17",
+      "last_missed": null,
+      "today": null,
+      "passed_on": "2026-11-30",
+      "earliest_pass": null,
+      "days": [
+        {
+          "date": "2026-11-17",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-18",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-19",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-20",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-23",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-24",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-25",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-26",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-27",
+          "state": "done"
+        },
+        {
+          "date": "2026-11-30",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-01",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-02",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-03",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-04",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-07",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-08",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-09",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-10",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-11",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-14",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-15",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-16",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-17",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-21",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-22",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-23",
+          "state": "done"
+        },
+        {
+          "date": "2026-12-24",
+          "state": "done"
+        }
+      ],
+      "available": true,
+      "label": "關機也能跑",
+      "rule": "2026-11-17 起連續 10 個交易日，每天都有一次跑完整條 pipeline；漏一天從 0 重算",
+      "source": "data/pipeline_events.jsonl 的 pipeline_complete（台北日期）× 證交所月曆",
+      "time_contract": "交易日那一跑跑完才 +1。寫這個檔的那一跑自己還沒跑完，所以當天記 running，隔天確認"
+    },
+    "B": {
+      "label": "Phase 2 判決",
+      "state": "fail",
+      "text": "不過",
+      "date": "2026-11-16",
+      "ref": "M673、PRE-REGISTRATION §49 結案",
+      "available": true,
+      "source": "docs/plan.json（老闆核准的判決紀錄）",
+      "time_contract": "老闆回「.」改紀錄才會動；不隨每日那一跑變"
+    },
+    "C": {
+      "label": "因子工廠",
+      "state": "fail",
+      "text": "第一輪三個都沒過",
+      "date": "2026-12-08",
+      "ref": "PRE-REGISTRATION §67.3、§69（研究分支 research-d3，98beaacf，還沒合進 main）",
+      "available": true,
+      "source": "docs/plan.json（老闆核准的判決紀錄）",
+      "time_contract": "老闆回「.」改紀錄才會動；不隨每日那一跑變"
+    },
+    "D": {
+      "label": "組合與韌性",
+      "state": "locked",
+      "text": "要 2 條訊號過關，目前 0 條",
+      "ref": "總體計畫（老闆 2026-11-13 拍板）：B 過了、手上有兩條以上過關的訊號才開",
+      "available": true,
+      "source": "docs/plan.json（老闆核准的判決紀錄）",
+      "time_contract": "老闆回「.」改紀錄才會動；不隨每日那一跑變"
+    },
+    "E": {
+      "label": "同意／不同意",
+      "state": "locked",
+      "text": "排在 D 後面",
+      "ref": "總體計畫（老闆 2026-11-13 拍板）",
+      "available": true,
+      "source": "docs/plan.json（老闆核准的判決紀錄）",
+      "time_contract": "老闆回「.」改紀錄才會動；不隨每日那一跑變"
+    }
+  }
+}
