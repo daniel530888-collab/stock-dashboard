@@ -1,0 +1,31 @@
+{
+  "_說明": "首頁關卡列 B～E 的判決紀錄（①-1，M767，老闆 2026-12-10 回「.」）。這幾格是老闆拍板的判決，不是算出來的數字，所以放在這裡、不寫在程式裡。判決類檔案：每次改都要先給老闆看、等「.」才 commit。關卡 A 不在這裡，由 src/progress_stage.py 從 data/pipeline_events.jsonl 與證交所月曆算。state 只能是 pass／fail／locked。",
+  "gates": {
+    "B": {
+      "label": "Phase 2 判決",
+      "state": "fail",
+      "text": "不過",
+      "date": "2026-11-16",
+      "ref": "M673、PRE-REGISTRATION §49 結案"
+    },
+    "C": {
+      "label": "因子工廠",
+      "state": "fail",
+      "text": "第一輪三個都沒過",
+      "date": "2026-12-08",
+      "ref": "PRE-REGISTRATION §67.3、§69（研究分支 research-d3，98beaacf，還沒合進 main）"
+    },
+    "D": {
+      "label": "組合與韌性",
+      "state": "locked",
+      "text": "要 2 條訊號過關，目前 0 條",
+      "ref": "總體計畫（老闆 2026-11-13 拍板）：B 過了、手上有兩條以上過關的訊號才開"
+    },
+    "E": {
+      "label": "同意／不同意",
+      "state": "locked",
+      "text": "排在 D 後面",
+      "ref": "總體計畫（老闆 2026-11-13 拍板）"
+    }
+  }
+}
